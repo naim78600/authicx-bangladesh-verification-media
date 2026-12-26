@@ -20,7 +20,6 @@ Independent verification and field-intelligence company providing identity, Cont
 - [eKYC Solutions Bangladesh](https://authicx.com/services/ekyc-bangladesh)
 - [Business KYB & Merchant Verification](https://authicx.com/services/business-kyb-merchant-verification-bangladesh)
 - [Employee Background Verification](https://authicx.com/services/employee-background-verification-bangladesh)
-- [NID Verification Bangladesh](https://authicx.com/services/nid-verification-bangladesh)
 - [Address Verification Bangladesh](https://authicx.com/services/address-verification-bangladesh)
 
 ## Official Visual Media Gallery (Images 1–150)
